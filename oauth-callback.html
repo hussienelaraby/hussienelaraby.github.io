@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OAuth callback</title>
+<style>body{font-family:ui-monospace,Menlo,monospace;padding:24px;line-height:1.6}code{word-break:break-all;background:#eee;padding:2px 4px}</style>
+</head><body>
+<h1>OAuth callback</h1>
+<p>code: <code id="c">(none)</code></p>
+<p>error: <code id="e">(none)</code></p>
+<script>
+var p = new URLSearchParams(location.search);
+document.getElementById('c').textContent = p.get('code') || '(none)';
+document.getElementById('e').textContent = p.get('error') || '(none)';
+</script>
+</body></html>
